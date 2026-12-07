@@ -1,0 +1,6 @@
+{
+  "name": "Artisan Marketplace",
+  "description": "A marketplace platform for local disabled artisans to showcase and sell handmade goods, featuring secure checkout, real-time messaging, ratings, and user profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
